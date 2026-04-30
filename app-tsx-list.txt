@@ -1,0 +1,16 @@
+﻿.\app\layout.tsx
+.\app\page.tsx
+.\app\altitude\page.tsx
+.\app\altitude\all\page.tsx
+.\app\altitude\[id]\page.tsx
+.\app\books\page.tsx
+.\app\books\new\page.tsx
+.\app\books\[id]\page.tsx
+.\app\books\[id]\cast\page.tsx
+.\app\books\[id]\cast\new\page.tsx
+.\app\books\[id]\cast\[castId]\page.tsx
+.\app\books\[id]\edit\page.tsx
+.\app\login\page.tsx
+.\app\reading-logs\new\page.tsx
+.\app\reading-logs\[id]\page.tsx
+.\app\signup\page.tsx
